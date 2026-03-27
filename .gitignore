@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+.venv_py314_backup/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mac system files
+.DS_Store
+
+# Model files
+ml model/*.pkl
+ml model/*.joblib
+
+# Dataset (optional)
+dataset/*.csv
+
+# Logs
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
